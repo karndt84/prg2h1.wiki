@@ -2,4 +2,6 @@
 
 Who the f*** is General Failure and what does he on my PC
 
+![](http://stern.klamsi.biz/sortier.gif)
+
 
